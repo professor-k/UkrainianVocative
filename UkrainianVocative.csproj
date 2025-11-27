@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+
+    <!-- NuGet Package Metadata -->
+    <PackageId>UkrainianVocative</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Andriy Kvasnytsya, Claude (Anthropic)</Authors>
+    <Description>Converts Ukrainian first names to vocative case (кличний відмінок). Supports Ukrainian, Russian, and Latin transliterated names with automatic conversion to Ukrainian Cyrillic vocative forms.</Description>
+    <PackageTags>ukrainian;vocative;declension;names;localization;кличний;відмінок</PackageTags>
+    <PackageProjectUrl>https://github.com/professor-k/UkrainianVocative</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/professor-k/UkrainianVocative</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Copyright>Copyright (c) Andriy Kvasnytsya 2025</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="UkrainianVocative.csv" />
+    <EmbeddedResource Include="RussianToUkrainian.csv" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>

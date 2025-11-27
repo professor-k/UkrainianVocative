@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+
+# Temp files
+*.sql
+check_results.txt
+names*.csv
+*.tmp
+
+# VS
+.vs/
