@@ -178,6 +178,8 @@ namespace UkrainianVocative
             var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             using var reader = new StreamReader(stream);
 
+            reader.ReadLine(); // Skip header row
+
             string line;
             while ((line = reader.ReadLine()) != null)
             {
