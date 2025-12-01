@@ -6,7 +6,7 @@
 
     <!-- NuGet Package Metadata -->
     <PackageId>UkrainianVocative</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Andriy Kvasnytsya, Claude (Anthropic)</Authors>
     <Description>Converts Ukrainian first names to vocative case (кличний відмінок). Supports Ukrainian, Russian, and Latin transliterated names with automatic conversion to Ukrainian Cyrillic vocative forms.</Description>
     <PackageTags>ukrainian;vocative;declension;names;localization;кличний;відмінок</PackageTags>
